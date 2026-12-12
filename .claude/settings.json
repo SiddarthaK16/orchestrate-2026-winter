@@ -1,0 +1,53 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git branch --list *)",
+      "Bash(git remote -v)",
+      "Bash(ls *)",
+      "Bash(pwd)"
+    ],
+    "ask": [
+      "Bash(uv add *)",
+      "Bash(uv pip install *)",
+      "Bash(pip install *)",
+      "Bash(npm install *)",
+      "Bash(docker *)",
+      "Bash(sudo *)",
+      "Bash(rm *)"
+    ],
+    "deny": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git fetch *)",
+      "Bash(git merge *)",
+      "Bash(git rebase *)",
+      "Bash(git reset *)",
+      "Bash(git stash *)",
+      "Bash(git switch *)",
+      "Bash(git checkout *)",
+      "Bash(git restore *)",
+      "Bash(git cherry-pick *)",
+      "Bash(git revert *)",
+      "Bash(git branch *)",
+      "Bash(git tag *)",
+      "Bash(git init *)",
+      "Bash(git clean *)",
+      "Bash(git worktree *)",
+      "Bash(git config *)",
+      "Bash(git remote add *)",
+      "Bash(git remote remove *)",
+      "Bash(git remote set-url *)",
+      "Bash(gh pr *)",
+      "Bash(rm -rf *)",
+      "Edit(.claude/settings.json)",
+      "Edit(.claude/settings.local.json)"
+    ]
+  }
+}
